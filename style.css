@@ -197,18 +197,6 @@ ul li:hover {
   }
 }
 
-@media (min-width: 950px) {
-  main {
-    max-width: 900px;
-    margin: 30px auto;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    flex: 1 0 auto;
-    min-height: 0;
-  }
-}
-
 /* --- For Mobile Devices (up to 600px) --- */
 @media (max-width: 600px) {
   body {
@@ -240,5 +228,6 @@ footer {
   position: relative;
   z-index: 2;
 }
+
 
 
