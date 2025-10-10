@@ -171,11 +171,19 @@ ul li:hover {
   main {
     padding: 10px;
   }
+section {
+	padding: 15px;
+  }
 
+  img {
+    max-width: 100%;
+    height: auto;
+  }
   .logo {
     width: 60px;
   }
 }
+
 /* --- For Desktop Devices (min 950px) --- */
 @media (min-width: 950px) {
   body {
@@ -197,23 +205,6 @@ ul li:hover {
   }
 }
 
-/* --- For Mobile Devices (up to 600px) --- */
-@media (max-width: 600px) {
-  body {
-    font-size: 14px;
-    padding: 10px;
-  }
-
-  header {
-    padding: 15px;
-  }
-
-  nav ul {
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-  }
-
 /* Footer styling */
 footer {
   text-align: center;
@@ -228,6 +219,7 @@ footer {
   position: relative;
   z-index: 2;
 }
+
 
 
 
