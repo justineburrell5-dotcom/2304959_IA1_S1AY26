@@ -1,175 +1,201 @@
-
-*, *::before, *::after {
-  box-sizing: border-box;
-}
-
-html, body {
-  margin: 0;
-  padding: 0;
-}
-
-html, body {
-  height: 100%;
-}
-
-body {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-  overflow-y: auto;
-}
-
-img, picture, video, svg {
-  max-width: 100%;
-  display: block;
-}
+/* Modern Font Pairing */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap');
 
 :root {
   --burgundy: #800020;
+  --burgundy-dark: #5c0017;
   --light-pink: #f8c9d4;
   --white: #ffffff;
-  --text-dark: #2e2e2e;
+  --text-dark: #262626;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
-  font-family: 'Batang', 'Times New Roman', Verdana, sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   margin: 0;
-  background: linear-gradient(to bottom right, var(--burgundy), var(--light-pink), var(--light-pink));
+  padding: 0;
+  background: linear-gradient(135deg, var(--burgundy) 0%, #b34d66 45%, var(--light-pink) 100%);
   background-attachment: fixed;
   color: var(--text-dark);
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
-/* Header */
+/* Header & Navigation */
 header {
-  background-color: var(--burgundy);
+  background-color: rgba(92, 0, 23, 0.92);
+  backdrop-filter: blur(8px);
   color: var(--white);
-  padding: 20px;
+  padding: 15px 20px;
   text-align: center;
-  border-bottom-left-radius: 20px;
-  border-bottom-right-radius: 20px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
 }
 
-
-.header-inline {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.inline-gif {
-  width: 72px;
-  height: auto;
-  border-radius: 8px;
+header h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--white);
+  margin: 10px 0;
 }
 
 .logo {
   width: 80px;
   height: auto;
   border-radius: 50%;
+  border: 2px solid var(--light-pink);
 }
 
-/* Navigation */
 nav ul {
   list-style: none;
   padding: 0;
-  margin-top: 15px;
+  margin: 12px 0 0 0;
   display: flex;
   justify-content: center;
-  gap: 25px;
+  flex-wrap: wrap;
+  gap: 15px;
 }
 
-
 nav a {
+  display: inline-block;
   text-decoration: none;
-  color: var(--light-pink);
-  font-weight: bold;
-  transition: color 0.3s, text-decoration 0.3s;
+  color: var(--white);
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: background-color 0.25s ease, transform 0.2s ease;
 }
 
 nav a:hover {
-  color: var(--white);
-  text-decoration: underline;
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
 }
 
-/* Layout */
+/* Main Content & Floating Cards */
 main {
-  max-width: 900px;
+  max-width: 960px;
   margin: 30px auto;
-  padding: 20px;
-  border: 2px solid var(--white);
-
+  padding: 0 20px;
 }
 
-/* Section Boxes */
-section {
-  margin-bottom: 40px;
-  padding: 20px;
-  background: var(--light-pink);
-  border-radius: 15px;
-  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.08);
-  
+section, #contact {
+  margin-bottom: 30px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(64, 0, 16, 0.12);
+  border-top: 4px solid var(--burgundy);
 }
 
-#contact {
-  padding: 20px;
-  background: var(--light-pink);
-  border-radius: 15px;
-  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.08);
-  text-align: center;
-
-}
-
+/* Profile Image */
 .profile-img {
-      display: block;
-      margin: 0 auto 20px auto;
-      border-radius: 50%;
-      border: 4px solid var(--burgundy);
-      box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.1);
-      width: 180px;
-      height: 180px;
-      object-fit: cover;
-      transition: transform 0.3s;
- }
+  display: block;
+  margin: 0 auto 20px auto;
+  border-radius: 50%;
+  border: 4px solid var(--burgundy);
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.1);
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
 
 .profile-img:hover {
-      transform: scale(1.05) rotate(-2deg);
-	}
+  transform: scale(1.05) rotate(-2deg);
+}
 
 /* Text Styles */
-h2 {
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
   color: var(--burgundy);
+}
+
+h2 {
+  margin-top: 0;
   margin-bottom: 15px;
+  border-bottom: 2px solid var(--light-pink);
+  padding-bottom: 8px;
 }
 
 p {
   line-height: 1.7;
 }
 
-.listInfo{
-	list-style:none;
+.listInfo {
+  list-style: none;
+  padding-left: 0;
 }
 
-/* Hover and Transitions */
-ul li:hover {
-  transform: scale(1.05);
-  transition: all 0.3s;
+.listInfo li {
+  margin-bottom: 10px;
+}
+
+/* Optional Button Style for Resume Link */
+.resume-btn, a[href$=".pdf"] {
+  display: inline-block;
+  background-color: var(--burgundy);
+  color: var(--white) !important;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 8px;
+  margin-top: 10px;
+  transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+.resume-btn:hover, a[href$=".pdf"]:hover {
+  background-color: var(--burgundy-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(128, 0, 32, 0.25);
+}
+
+/* Footer & Social Links */
+footer {
+  background-color: var(--burgundy-dark);
+  color: var(--white);
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.social-links a {
+  color: var(--light-pink);
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+  transition: color 0.3s ease;
 }
 
 .social-links a:hover {
-  color: #cc3366;
+  color: var(--white);
 }
 
-
+/* --- For Mobile Devices (max 600px) --- */
 @media (max-width: 600px) {
+  header {
+    position: static;
+  }
+
   nav ul {
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
   }
 
   main {
-    padding: 10px;
+    padding: 0 12px;
+    margin: 20px auto;
+  }
+
+  section, #contact {
+    padding: 20px;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
   }
 
   .logo {
@@ -177,30 +203,18 @@ ul li:hover {
   }
 }
 
+/* --- For Desktop Devices (min 950px) --- */
 @media (min-width: 950px) {
+  body {
+    font-size: 16px;
+  }
+
   main {
-    max-width: 900px;
-    margin: 30px auto;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    flex: 1 0 auto;
-    min-height: 0;
+    max-width: 1000px;
+    margin: 40px auto;
+  }
+
+  nav ul {
+    gap: 25px;
   }
 }
-
-/* Footer styling */
-footer {
-  text-align: center;
-  padding: 10px;
-  margin-top: 20px;
-  background-color: var(--burgundy);
-  color: var(--white);
-  flex-shrink: 0;
-}
-
-footer {
-  position: relative;
-  z-index: 2;
-}
-
