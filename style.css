@@ -32,7 +32,7 @@ img, picture, video, svg {
 }
 
 body {
-  font-family: 'Batang', 'Times New Roman', Verdana, sans-serif;
+  font-family: 'Lora', 'Plus Jakarta Sans', Verdana, sans-serif;
   margin: 0;
   background: linear-gradient(to bottom right, var(--burgundy), var(--light-pink), var(--light-pink));
   background-attachment: fixed;
